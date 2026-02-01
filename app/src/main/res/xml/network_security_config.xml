@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        For development only: permit cleartext traffic when the app is debuggable.
+        This allows both emulator and physical device testing with local HTTP backends.
+        In production builds cleartext remains disallowed by the base-config below.
+    -->
+    <debug-overrides>
+        <base-config cleartextTrafficPermitted="true" />
+    </debug-overrides>
+
+    <!-- Production/base config: keep cleartext disabled by default -->
+    <base-config cleartextTrafficPermitted="false" />
+
+    <!-- Allow cleartext for emulator localhost -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+
+    <!-- Specific domain allowing can be added here if needed (not required with debug-overrides) -->
+</network-security-config>
