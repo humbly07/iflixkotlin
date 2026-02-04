@@ -64,6 +64,9 @@
     <string name="sign_up">Sign Up</string>
     <string name="welcome_back">Welcome Back</string>
     <string name="welcome">Welcome</string>
+    <string name="sign_in_message">Sign in to continue</string>
+    <string name="sign_up_message">Create your account</string>
+    <string name="forgot_password">Forgot Password?</string>
     
     <!-- Admin Strings -->
     <string name="admin_panel">Admin Panel</string>
